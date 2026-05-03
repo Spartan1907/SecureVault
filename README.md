@@ -139,11 +139,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Author
 
-**Sunny Garg**
-- Email: sunnygarg887@gmail.com
-- GitHub: [@gargpb31](https://github.com/gargpb31)
-- LinkedIn: [Sunny Garg](https://linkedin.com/in/gargpb31)
-- Portfolio: [Portfolio](https://portfolio-sunny-gargs-projects.vercel.app/)
+**Chahat Kumar**
+- Email: ck9663861@gmail.com
+- GitHub: [@Spartan1907](https://github.com/Spartan1907)
+- LinkedIn: [Chahat Kumar](https://linkedin.com/in/chahatkumar)
 
 ## 🙏 Acknowledgments
 

@@ -1,12 +1,10 @@
 "use client";
-import Image from "next/image";
 import React from "react";
 import {
   Mail,
   Phone,
   Github,
   Linkedin,
-  Globe,
   Download,
   Award,
   Code,
@@ -17,8 +15,8 @@ import {
 const AboutPage = () => {
   const stats = [
     { icon: Code, label: "1000+", description: "DSA Problems Solved" },
-    { icon: Users, label: "50+", description: "Projects Completed" },
-    { icon: Award, label: "3+", description: "Years Experience" },
+    { icon: Users, label: "20+", description: "Projects Completed" },
+    { icon: Award, label: "2+", description: "Years Experience" },
     { icon: Shield, label: "100%", description: "Secure Applications" },
   ];
 
@@ -32,21 +30,6 @@ const AboutPage = () => {
         <div className="max-w-4xl w-full">
           <div className="glass-effect rounded-3xl p-8 md:p-12 border border-white/10">
             <div className="flex flex-col items-center text-center gap-8">
-              {/* Profile Section */}
-              <div className="relative">
-                <div className="w-32 h-32 md:w-40 md:h-40 relative">
-                  <Image
-                    src="/pic.jpeg"
-                    alt="Sunny Garg"
-                    fill
-                    className="rounded-full object-cover border-4 border-gradient-to-r from-purple-500 to-pink-500 shadow-2xl"
-                  />
-                  <div className="absolute -bottom-2 -right-2 w-8 h-8 bg-gradient-to-r from-green-500 to-emerald-500 rounded-full flex items-center justify-center">
-                    <div className="w-3 h-3 bg-white rounded-full"></div>
-                  </div>
-                </div>
-              </div>
-
               <div className="space-y-4">
                 <h1 className="text-4xl md:text-5xl font-bold gradient-text">
                   About Me
@@ -55,7 +38,7 @@ const AboutPage = () => {
                 <p className="text-lg md:text-xl leading-relaxed text-slate-300 max-w-3xl">
                   Hi, I&apos;m{" "}
                   <span className="text-purple-300 font-semibold">
-                    Sunny Garg
+                    Chahat Kumar
                   </span>
                   , a passionate{" "}
                   <span className="text-purple-300 font-semibold">
@@ -116,27 +99,27 @@ const AboutPage = () => {
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <a
-                    href="mailto:sunnygarg887@gmail.com"
+                    href="mailto:ck9663861@gmail.com"
                     className="flex items-center gap-3 p-4 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 transition-all duration-300 group"
                   >
                     <Mail className="w-5 h-5 text-purple-400" />
                     <div>
                       <div className="text-sm text-slate-400">Email</div>
                       <div className="text-white group-hover:text-purple-300 transition-colors">
-                        sunnygarg887@gmail.com
+                        ck9663861@gmail.com
                       </div>
                     </div>
                   </a>
 
                   <a
-                    href="tel:+916280751806"
+                    href="tel:+917856882493"
                     className="flex items-center gap-3 p-4 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 transition-all duration-300 group"
                   >
                     <Phone className="w-5 h-5 text-purple-400" />
                     <div>
                       <div className="text-sm text-slate-400">Phone</div>
                       <div className="text-white group-hover:text-purple-300 transition-colors">
-                        +91 62807 51806
+                        +91 78568 82493
                       </div>
                     </div>
                   </a>
@@ -146,7 +129,7 @@ const AboutPage = () => {
               {/* Social Links */}
               <div className="flex flex-wrap justify-center gap-4">
                 <a
-                  href="https://github.com/gargpb31"
+                  href="https://github.com/Spartan1907"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 px-6 py-3 rounded-xl bg-white/5 border border-white/10 text-white hover:bg-white/10 hover:border-purple-500/50 transition-all duration-300 group"
@@ -156,7 +139,7 @@ const AboutPage = () => {
                 </a>
 
                 <a
-                  href="https://linkedin.com/in/gargpb31"
+                  href="https://www.linkedin.com/in/chahat-kumar-707125333/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 px-6 py-3 rounded-xl bg-white/5 border border-white/10 text-white hover:bg-white/10 hover:border-purple-500/50 transition-all duration-300 group"
@@ -164,21 +147,11 @@ const AboutPage = () => {
                   <Linkedin className="w-5 h-5 group-hover:text-purple-300 transition-colors" />
                   <span>LinkedIn</span>
                 </a>
-
-                <a
-                  href="https://portfolio-sunny-gargs-projects.vercel.app/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 px-6 py-3 rounded-xl bg-white/5 border border-white/10 text-white hover:bg-white/10 hover:border-purple-500/50 transition-all duration-300 group"
-                >
-                  <Globe className="w-5 h-5 group-hover:text-purple-300 transition-colors" />
-                  <span>Portfolio</span>
-                </a>
               </div>
 
               {/* Resume Download */}
               <a
-                href="/resume.pdf"
+                href="/chahat_kumar_resume-4.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white font-semibold rounded-xl transition-all duration-200 hover:shadow-lg hover:shadow-purple-500/25 hover:scale-105"
